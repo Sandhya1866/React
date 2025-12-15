@@ -28,7 +28,7 @@ A modern, scalable task management application built with React.js frontend and 
 -  **Error Handling** - Comprehensive error handling and validation
 -  **Modular Structure** - Organized codebase for easy scaling
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Frontend:**
 - React.js 18
