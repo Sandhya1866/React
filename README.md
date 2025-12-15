@@ -2,30 +2,31 @@
 
 A modern, scalable task management application built with React.js frontend and Node.js/Express backend, featuring JWT authentication, CRUD operations, and responsive design.
 
-## 🚀 Features
+##  Features
 
 ### Frontend (React.js)
-- ✅ **Responsive Design** - Built with TailwindCSS for mobile-first responsive UI
-- ✅ **Authentication Flow** - Complete login/register with form validation
-- ✅ **Protected Routes** - Dashboard and profile pages require authentication
-- ✅ **Task Management** - Full CRUD operations on tasks
-- ✅ **Search & Filter** - Real-time search and filtering by status, priority
-- ✅ **Profile Management** - User profile viewing and editing
-- ✅ **Modern UI/UX** - Clean, intuitive interface with loading states and notifications
+-  **Responsive Design** - Built with TailwindCSS for mobile-first responsive UI
+-  **Authentication Flow** - Complete login/register with form validation
+-  **Protected Routes** - Dashboard and profile pages require authentication
+-  **Task Management** - Full CRUD operations on tasks
+-  **Search & Filter** - Real-time search and filtering by status, priority
+-  **Profile Management** - User profile viewing and editing
+-  **Modern UI/UX** - Clean, intuitive interface with loading states and notifications
 
 ### Backend (Node.js/Express)
-- ✅ **JWT Authentication** - Secure token-based authentication
-- ✅ **Password Security** - Bcrypt hashing for password protection
-- ✅ **RESTful APIs** - Well-structured API endpoints
-- ✅ **MongoDB Integration** - Mongoose ODM for database operations
-- ✅ **Input Validation** - Server-side validation and error handling
-- ✅ **CORS Support** - Cross-origin resource sharing enabled
+-  **JWT Authentication** - Secure token-based authentication
+-  **Password Security** - Bcrypt hashing for password protection
+-  **RESTful APIs** - Well-structured API endpoints
+-  **MongoDB Integration** - Mongoose ODM for database operations
+-  **Input Validation** - Server-side validation and error handling
+-  **CORS Support** - Cross-origin resource sharing enabled
 
 ### Security & Scalability
-- ✅ **Password Hashing** - Bcrypt with salt rounds
-- ✅ **JWT Middleware** - Token validation for protected routes
-- ✅ **Error Handling** - Comprehensive error handling and validation
-- ✅ **Modular Structure** - Organized codebase for easy scaling
+-
+-   **Password Hashing** - Bcrypt with salt rounds
+-  **JWT Middleware** - Token validation for protected routes
+-  **Error Handling** - Comprehensive error handling and validation
+-  **Modular Structure** - Organized codebase for easy scaling
 
 ## 🛠️ Tech Stack
 
@@ -44,7 +45,7 @@ A modern, scalable task management application built with React.js frontend and 
 - Bcrypt.js
 - CORS
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 - Node.js (v14 or higher)
@@ -124,7 +125,7 @@ A modern, scalable task management application built with React.js frontend and 
 - `sortBy` - Sort by field (createdAt, dueDate, title, priority, status)
 - `order` - Sort order (asc, desc)
 
-## 📱 Application Flow
+##  Application Flow
 
 1. **Landing** - Redirects to dashboard (or login if not authenticated)
 2. **Authentication** - Register/Login with form validation
@@ -136,7 +137,7 @@ A modern, scalable task management application built with React.js frontend and 
 4. **Profile** - User profile management
 5. **Logout** - Secure logout with token cleanup
 
-## 🔒 Security Features
+##  Security Features
 
 - **Password Hashing**: Bcrypt with 12 salt rounds
 - **JWT Tokens**: 7-day expiration with secure secret
@@ -145,7 +146,7 @@ A modern, scalable task management application built with React.js frontend and 
 - **CORS Configuration**: Proper cross-origin setup
 - **Error Handling**: Secure error messages without sensitive data exposure
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 ├── Backend/
@@ -189,7 +190,7 @@ A modern, scalable task management application built with React.js frontend and 
 └── README.md                # This file
 ```
 
-## 🚀 Production Scaling Considerations
+##  Production Scaling Considerations
 
 ### Frontend Scaling
 1. **Code Splitting**: Implement React.lazy() for route-based code splitting
@@ -230,7 +231,7 @@ A modern, scalable task management application built with React.js frontend and 
 - Integration tests for API endpoints
 - Load testing for performance validation
 
-## 📝 API Documentation
+##  API Documentation
 
 For detailed API documentation with request/response examples, see the Postman collection:
 
@@ -262,7 +263,7 @@ Content-Type: application/json
 }
 ```
 
-## 👨‍💻 Developer
+##  Developer
 
 This project was developed as part of a Frontend Developer Intern assignment, demonstrating:
 - Full-stack development capabilities
@@ -271,6 +272,6 @@ This project was developed as part of a Frontend Developer Intern assignment, de
 - Security-first development approach
 - Scalable architecture design
 
-## 📄 License
+##  License
 
 This project is licensed under the ISC License."# React" 
